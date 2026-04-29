@@ -1,0 +1,14 @@
+C:\DemoExam\projects\B\demoB\bin\Debug\demoB.exe.config
+C:\DemoExam\projects\B\demoB\bin\Debug\demoB.exe
+C:\DemoExam\projects\B\demoB\bin\Debug\demoB.pdb
+C:\DemoExam\projects\B\demoB\obj\Debug\demoB.csproj.AssemblyReference.cache
+C:\DemoExam\projects\B\demoB\obj\Debug\demoB.Authorization.resources
+C:\DemoExam\projects\B\demoB\obj\Debug\demoB.Product.resources
+C:\DemoExam\projects\B\demoB\obj\Debug\demoB.Properties.Resources.resources
+C:\DemoExam\projects\B\demoB\obj\Debug\demoB.csproj.GenerateResource.cache
+C:\DemoExam\projects\B\demoB\obj\Debug\demoB.csproj.CoreCompileInputs.cache
+C:\DemoExam\projects\B\demoB\obj\Debug\demoB.exe
+C:\DemoExam\projects\B\demoB\obj\Debug\demoB.pdb
+C:\DemoExam\projects\B\demoB\bin\Debug\System.Data.SqlClient.dll
+C:\DemoExam\projects\B\demoB\bin\Debug\System.Data.SqlClient.xml
+C:\DemoExam\projects\B\demoB\obj\Debug\demoB.csproj.Up2Date
