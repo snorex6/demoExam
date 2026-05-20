@@ -4,7 +4,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace demoB
+namespace demo
 {
     internal static class Program
     {
@@ -16,7 +16,7 @@ namespace demoB
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Authorization());
+            Application.Run(new Auth());
         }
     }
 }
