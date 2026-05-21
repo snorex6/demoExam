@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace demoB.Properties
+namespace demoA.Properties
 {
 
 
